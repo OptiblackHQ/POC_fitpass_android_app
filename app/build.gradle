@@ -1,0 +1,7 @@
+def appsFlyerKey = System.getenv("APPSFLYER_DEV_KEY") ?: ""
+
+android {
+    defaultConfig {
+        buildConfigField "String", "APPSFLYER_DEV_KEY", "\"${appsFlyerKey}\""
+    }
+}
